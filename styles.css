@@ -363,7 +363,27 @@ button{cursor:pointer}
 }
 
 
-/* Fix event venue paragraph inheriting the full venue-section layout styles. */
+/* Footer: use the newly supplied close-up photograph, not the main couple portrait. */
+.finale-image {
+  background:
+    url("assets/ayushi-krishnendu-hands-footer.webp") center 48% / cover no-repeat !important;
+  transform: none !important;
+}
+.finale-shade {
+  background:
+    linear-gradient(90deg, rgba(35,12,22,.62), rgba(43,13,23,.34), rgba(35,12,22,.62)),
+    linear-gradient(0deg, rgba(24,9,15,.48), rgba(24,9,15,.08) 60%) !important;
+}
+@media (max-width: 760px) {
+  .finale-image {
+    background-position: center 48% !important;
+  }
+  .finale-shade {
+    background: linear-gradient(180deg, rgba(28,10,18,.38), rgba(28,10,18,.58)) !important;
+  }
+}
+
+/* Keep the event venue directly below its time, avoiding inherited venue-section spacing. */
 .event-details .venue {
   display: block;
   padding: 0;
@@ -375,14 +395,8 @@ button{cursor:pointer}
   line-height: 1.65;
   color: #806d64;
 }
-.event-details .event-divider {
-  margin: 17px 0 12px;
-}
-.event-details {
-  padding-bottom: 24px;
-}
+.event-details .event-divider { margin: 17px 0 12px; }
+.event-details { padding-bottom: 24px; }
 @media (max-width: 640px) {
-  .event-details .venue {
-    margin: 9px 0 18px;
-  }
+  .event-details .venue { margin: 9px 0 18px; }
 }
